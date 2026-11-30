@@ -1,0 +1,8 @@
+txn_id,agent_id,txn_type,amount,txn_date,amount_imputed,is_iqr_outlier,is_extreme_outlier,county,onboarded
+TX00056,AG099,deposit,8507.0,2026-04-01,False,True,False,,
+TX00069,AG099,withdrawal,1877.0,2026-04-24,False,False,False,,
+TX00078,AG099,deposit,1770.0,2026-04-06,False,False,False,,
+TX00238,AG099,deposit,4944.0,2026-04-06,False,False,False,,
+TX00268,AG099,deposit,3110.0,2026-04-09,False,False,False,,
+TX00445,AG099,deposit,5309.0,2026-04-27,False,False,False,,
+TX00558,AG099,deposit,1639.0,2026-03-22,False,False,False,,
